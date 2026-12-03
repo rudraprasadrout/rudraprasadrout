@@ -31,6 +31,19 @@ I am **Rudra Prasad Rout**, a B.Tech Computer Science & Engineering student spec
 
 ---
 
+### 🏆 Highlights
+
+<table align="center">
+  <tr>
+    <td align="center" width="25%"><h2>Top 8</h2><sub>of 3,700+ teams<br><b>ESSPL TechNova 3.0</b></sub></td>
+    <td align="center" width="25%"><h2>Top 50</h2><sub>university teams<br><b>Smart India Hackathon 2025</b></sub></td>
+    <td align="center" width="25%"><h2>2× SIH</h2><sub>Team Leader<br><b>2025 and 2026</b></sub></td>
+    <td align="center" width="25%"><h2>4 Live</h2><sub>ML web apps<br><b>deployed and running</b></sub></td>
+  </tr>
+</table>
+
+---
+
 ### 🛠️ Neural Network of Skills
 
 <table>
@@ -106,35 +119,67 @@ I am **Rudra Prasad Rout**, a B.Tech Computer Science & Engineering student spec
 
 ---
 
-### 🧪 Featured Data Experiments & Engineering Projects
+### 🚀 Featured Projects
 
-<div align="center">
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>🚛 PathNER</h4>
+      <sub><b>SIH 2026 · Team Leader & Backend</b></sub><br>
+      AI logistics platform that models North East India's road network as a live risk graph of <b>968 settlements</b> and <b>840 roads</b>, with <b>93.3%</b> accurate risk models.<br><br>
+      <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask" /> <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" /> <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" /><br><br>
+      <a href="https://github.com/rudraprasadrout/NER_Smart_logistic_AI_Platform_UpWorld_Devs_SIH_2026">📂 Code</a>
+    </td>
+    <td width="50%" valign="top">
+      <h4>🌿 SwachhLens</h4>
+      <sub><b>Top 8 of 3,700+ · TechNova 3.0</b></sub><br>
+      Civic waste reporting for Bhubaneswar Municipal Corp. Mistral Pixtral classifies waste, OpenCV blurs faces and plates, and reports within <b>20m</b> are merged. Works in English, Odia and Hindi.<br><br>
+      <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask" /> <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white" /> <img src="https://img.shields.io/badge/Mistral_AI-FA520F?style=flat-square" /><br><br>
+      <a href="https://github.com/rudraprasadrout/swatchha_lense_technova_3.0_UpworldDevs">📂 Code</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>🫀 HeartSense AI</h4>
+      <sub><b>92.59% accuracy · 91.34% ROC-AUC</b></sub><br>
+      Heart disease risk predictor using 13 clinical features, served through a Flask API with a Tailwind CSS dashboard.<br><br>
+      <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask" /> <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" /> <img src="https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" /><br><br>
+      <a href="https://heartsenseai.netlify.app/">🌐 Live Demo</a> · <a href="https://github.com/rudraprasadrout/HeartDiseasePredictor">📂 Code</a>
+    </td>
+    <td width="50%" valign="top">
+      <h4>💻 Laptop Price Predictor</h4>
+      <sub><b>XGBoost pipeline · Live on Render</b></sub><br>
+      Predicts laptop prices from messy spec sheets using ColumnTransformers, a log-transformed target, and Random Forest vs XGBoost.<br><br>
+      <img src="https://img.shields.io/badge/XGBoost-1E8E3E?style=flat-square" /> <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" /> <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" /><br><br>
+      <a href="https://laptop-price-predictor-a58u.onrender.com">🌐 Live Demo</a> · <a href="https://github.com/rudraprasadrout/laptop-price-predictor">📂 Code</a>
+    </td>
+  </tr>
+</table>
 
-| Project | Domain / Tech Stack | Links |
+<details>
+<summary><b>➕ More projects</b></summary>
+<br>
+
+| Project | What it does | Links |
 | :--- | :--- | :--- |
-| **PathNER** | 🚛 AI Logistics Platform · Flask · NetworkX · Docker · SIH 2026 | [![](https://img.shields.io/badge/View-Code-blue?style=for-the-badge)](https://github.com/rudraprasadrout/NER_Smart_logistic_AI_Platform_UpWorld_Devs_SIH_2026) |
-| **SwachhLens** | 🌿 Civic AI · Mistral Pixtral · OpenCV · Top 8 at TechNova 3.0 | [![](https://img.shields.io/badge/View-Code-blue?style=for-the-badge)](https://github.com/rudraprasadrout/swatchha_lense_technova_3.0_UpworldDevs) |
-| **HeartSense AI** | 🫀 Logistic Regression · Flask API · 92.59% accuracy | [![](https://img.shields.io/badge/Live-Demo-green?style=for-the-badge)](https://heartsenseai.netlify.app/) [![](https://img.shields.io/badge/View-Code-blue?style=for-the-badge)](https://github.com/rudraprasadrout/HeartDiseasePredictor) |
-| **Laptop Price Predictor** | 💻 ML Pipeline · XGBoost · Streamlit | [![](https://img.shields.io/badge/Live-Demo-green?style=for-the-badge)](https://laptop-price-predictor-a58u.onrender.com) [![](https://img.shields.io/badge/View-Code-blue?style=for-the-badge)](https://github.com/rudraprasadrout/laptop-price-predictor) |
-| **SentixRP** | 📝 NLP · TF-IDF · Sentiment API | [![](https://img.shields.io/badge/Live-Demo-green?style=for-the-badge)](https://sentixrp.netlify.app) [![](https://img.shields.io/badge/View-Code-blue?style=for-the-badge)](https://github.com/rudraprasadrout/Sentiment-analysis-using-NLP) |
-| **CityZen Platform** | 🗺️ Civic Data & Backend Routing · SIH 2025 Top 50 | [![](https://img.shields.io/badge/Repo-Access-8B0000?style=for-the-badge)](https://github.com/rudraprasadrout/OpenWorld) |
-| **CRICSCORE** | 🏏 Live Score Projection · Regression | [![](https://img.shields.io/badge/View_Project-Analysis-red?style=for-the-badge)](https://github.com/rudraprasadrout/Cricket_score_predictor_CRICSCORE) |
-| **Olympics Explorer** | 📊 120 Years of Data · Pandas · Plotly · Streamlit | [![](https://img.shields.io/badge/Live-Demo-green?style=for-the-badge)](https://olympics-analysis-web-app-0v23.onrender.com/) [![](https://img.shields.io/badge/View-Code-blue?style=for-the-badge)](https://github.com/rudraprasadrout/Olympics_analysis_web_app) |
+| **SentixRP** | NLP sentiment analysis with a JSON API (TF-IDF, NLTK, TextBlob) | [Live](https://sentixrp.netlify.app) · [Code](https://github.com/rudraprasadrout/Sentiment-analysis-using-NLP) |
+| **CityZen** | Civic grievance platform, SIH 2025 Top 50 | [Code](https://github.com/rudraprasadrout/OpenWorld) |
+| **CRICSCORE** | Live first-innings IPL score projection | [Code](https://github.com/rudraprasadrout/Cricket_score_predictor_CRICSCORE) |
+| **Olympics Explorer** | 120 years of Olympic data in Streamlit | [Live](https://olympics-analysis-web-app-0v23.onrender.com/) · [Code](https://github.com/rudraprasadrout/Olympics_analysis_web_app) |
 
-</div>
+</details>
+
 
 ---
 
-### 💼 Professional Timeline & Experience
+### 💼 Experience
 
-* **Top 8 Finalist** @ *ESSPL TechNova 3.0* (Sep 2026)  
-  *Top 8 of 3,700+ teams with SwachhLens, an AI civic waste reporting platform for Bhubaneswar Municipal Corporation.*
-* **Data Science Intern (Remote Sensing & GIS)** @ *India Space Academy* (May - Jul 2026)  
-  *Built Python geospatial workflows for satellite data, with project reports on groundwater potential zonation and AI-assisted crop type mapping.*
-* **Data Science Intern** @ *CodSoft* (May - Jun 2026)  
-  *Turned exploratory ML notebooks into reusable pipelines and deployed Streamlit web applications.*
-* **Team Leader** @ *Smart India Hackathon 2025 & 2026*  
-  *Top 50 in 2025 as Team Leader and Data Architect for CityZen. Led the PathNER team in 2026 (Problem Statement 26028).*
+| When | Role | What I did |
+| :--- | :--- | :--- |
+| **May - Jul 2026** | Data Science Intern (Remote Sensing & GIS), **India Space Academy** | Built Python geospatial workflows; reported on groundwater potential zonation and AI-assisted crop type mapping |
+| **May - Jun 2026** | Data Science Intern, **CodSoft** | Turned notebooks into reusable ML pipelines and deployed Streamlit apps |
+| **2025 - 2026** | Team Leader, **Smart India Hackathon** | Top 50 in 2025 (CityZen); led the PathNER team in 2026 |
+| **Sep 2026** | Finalist, **ESSPL TechNova 3.0** | Top 8 of 3,700+ teams with SwachhLens |
 
 ---
 
@@ -146,6 +191,17 @@ I am **Rudra Prasad Rout**, a B.Tech Computer Science & Engineering student spec
   <img src="https://img.shields.io/badge/Status-Actively_Building-orange?style=for-the-badge" />
 </p>
 
+---
+### 📊 GitHub Stats
+
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=rudraprasadrout&show_icons=true&theme=radical&hide_border=true&count_private=true" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rudraprasadrout&layout=compact&theme=radical&hide_border=true" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=rudraprasadrout&theme=radical&hide_border=true" />
+</p>
 ---
 
 ### 🤝 Connect with the Scientist
