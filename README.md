@@ -1,18 +1,6 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=soft&color=6A5ACD&height=200&section=header&text=Rudra%20Prasad%20Rout&fontSize=60&animation=fadeIn&fontAlignY=40&fontColor=FFFFFF" width="100%" />
+  <img src="assets/banner.gif" width="100%" alt="Rudra Prasad Rout, Data Science student and ML engineer" />
 </p>
-
-<table align="center">
-  <tr>
-    <td width="200" align="center">
-      <img src="assets/pixel-me.gif" width="180" alt="Pixel art portrait of Rudra" />
-    </td>
-    <td valign="middle">
-      <h3>Data Science & ML student at DRIEMS University</h3>
-      <p>I build machine learning projects and put them online.</p>
-    </td>
-  </tr>
-</table>
 
 <p align="center">
   <a href="https://rudraprasadrout.github.io/"><img src="https://img.shields.io/badge/Portfolio-6A5ACD?style=for-the-badge" /></a>
@@ -47,45 +35,32 @@ Right now I'm working on model deployment and backend APIs for ML, and learning 
 
 <table>
   <tr>
-    <td colspan="5"><strong>Data and Machine Learning</strong></td>
+    <td width="170" valign="middle"><b>Languages and Data</b></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=python,numpy,pandas&theme=light&perline=8" alt="python numpy pandas" /><br>
+      <img src="https://img.shields.io/badge/SQL-6A5ACD?style=flat-square" alt="SQL" /> <img src="https://img.shields.io/badge/Matplotlib-6A5ACD?style=flat-square" alt="Matplotlib" /> <img src="https://img.shields.io/badge/Seaborn-6A5ACD?style=flat-square" alt="Seaborn" /> <img src="https://img.shields.io/badge/GeoPandas-6A5ACD?style=flat-square" alt="GeoPandas" />
+    </td>
   </tr>
   <tr>
-    <td align="center"><img src="https://cdn.simpleicons.org/python/3776AB" height="38" alt="Python" /><br><sub>Python</sub></td>
-    <td align="center"><img src="https://cdn.simpleicons.org/numpy/013243" height="38" alt="NumPy" /><br><sub>NumPy</sub></td>
-    <td align="center"><img src="https://cdn.simpleicons.org/pandas/150458" height="38" alt="Pandas" /><br><sub>Pandas</sub></td>
-    <td align="center"><img src="https://cdn.simpleicons.org/scikitlearn/F7931E" height="38" alt="scikit-learn" /><br><sub>scikit-learn</sub></td>
-    <td align="center"><img src="https://img.shields.io/badge/XGBoost-1E8E3E?style=flat-square" height="28" alt="XGBoost" /><br><sub>XGBoost</sub></td>
+    <td width="170" valign="middle"><b>Machine Learning</b></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=sklearn,tensorflow,opencv&theme=light&perline=8" alt="sklearn tensorflow opencv" /><br>
+      <img src="https://img.shields.io/badge/XGBoost-6A5ACD?style=flat-square" alt="XGBoost" /> <img src="https://img.shields.io/badge/Keras-6A5ACD?style=flat-square" alt="Keras" /> <img src="https://img.shields.io/badge/NLTK-6A5ACD?style=flat-square" alt="NLTK" /> <img src="https://img.shields.io/badge/NetworkX-6A5ACD?style=flat-square" alt="NetworkX" />
+    </td>
   </tr>
   <tr>
-    <td align="center"><img src="https://cdn.simpleicons.org/tensorflow/FF6F00" height="38" alt="TensorFlow" /><br><sub>TensorFlow</sub></td>
-    <td align="center"><img src="https://cdn.simpleicons.org/keras/D00000" height="38" alt="Keras" /><br><sub>Keras</sub></td>
-    <td align="center"><img src="https://cdn.simpleicons.org/opencv/5C3EE8" height="38" alt="OpenCV" /><br><sub>OpenCV</sub></td>
-    <td align="center"><img src="https://img.shields.io/badge/NLTK-444444?style=flat-square" height="28" alt="NLTK" /><br><sub>NLTK</sub></td>
-    <td align="center"><img src="https://img.shields.io/badge/SQL-4169E1?style=flat-square" height="28" alt="SQL" /><br><sub>SQL</sub></td>
+    <td width="170" valign="middle"><b>Backend and Deployment</b></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=flask,docker,netlify,git,github,linux&theme=light&perline=8" alt="flask docker netlify git github linux" /><br>
+      <img src="https://img.shields.io/badge/Streamlit-6A5ACD?style=flat-square" alt="Streamlit" /> <img src="https://img.shields.io/badge/REST_APIs-6A5ACD?style=flat-square" alt="REST APIs" /> <img src="https://img.shields.io/badge/Render-6A5ACD?style=flat-square" alt="Render" />
+    </td>
   </tr>
   <tr>
-    <td colspan="5"><strong>Backend and Deployment</strong></td>
-  </tr>
-  <tr>
-    <td align="center"><img src="https://cdn.simpleicons.org/flask/000000" height="38" alt="Flask" /><br><sub>Flask</sub></td>
-    <td align="center"><img src="https://cdn.simpleicons.org/streamlit/FF4B4B" height="38" alt="Streamlit" /><br><sub>Streamlit</sub></td>
-    <td align="center"><img src="https://cdn.simpleicons.org/docker/2496ED" height="38" alt="Docker" /><br><sub>Docker</sub></td>
-    <td align="center"><img src="https://cdn.simpleicons.org/git/F05032" height="38" alt="Git" /><br><sub>Git</sub></td>
-    <td align="center"><img src="https://cdn.simpleicons.org/linux/FCC624" height="38" alt="Linux" /><br><sub>Linux</sub></td>
-  </tr>
-  <tr>
-    <td align="center"><img src="https://cdn.simpleicons.org/render/46E3B7" height="38" alt="Render" /><br><sub>Render</sub></td>
-    <td align="center"><img src="https://cdn.simpleicons.org/netlify/00C7B7" height="38" alt="Netlify" /><br><sub>Netlify</sub></td>
-    <td colspan="3"></td>
-  </tr>
-  <tr>
-    <td colspan="5"><strong>Learning</strong></td>
-  </tr>
-  <tr>
-    <td align="center"><img src="https://img.shields.io/badge/MLflow-0194E2?style=flat-square" height="28" alt="MLflow" /><br><sub>MLflow</sub></td>
-    <td align="center"><img src="https://img.shields.io/badge/DVC-13ADC7?style=flat-square" height="28" alt="DVC" /><br><sub>DVC</sub></td>
-    <td align="center"><img src="https://cdn.simpleicons.org/amazonaws/232F3E" height="38" alt="AWS" /><br><sub>AWS</sub></td>
-    <td colspan="2"></td>
+    <td width="170" valign="middle"><b>Learning</b></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=aws,kubernetes,jenkins,githubactions&theme=light&perline=8" alt="aws kubernetes jenkins githubactions" /><br>
+      <img src="https://img.shields.io/badge/MLflow-6A5ACD?style=flat-square" alt="MLflow" /> <img src="https://img.shields.io/badge/DVC-6A5ACD?style=flat-square" alt="DVC" />
+    </td>
   </tr>
 </table>
 
@@ -198,25 +173,20 @@ flowchart LR
 
 ### GitHub Stats
 
-### 📊 GitHub Stats
-
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=rudraprasadrout&show_icons=true&theme=radical&hide_border=true" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=rudraprasadrout&show_icons=true&theme=radical&hide_border=true&count_private=true" />
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rudraprasadrout&layout=compact&theme=radical&hide_border=true" />
 </p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=rudraprasadrout&theme=radical&hide_border=true" />
-</p>
-
 
 ---
 
 ### Contact
 
-Email: [routrp07@gmail.com](mailto:routrp07@gmail.com)
-LinkedIn: [linkedin.com/in/routrp07](https://linkedin.com/in/routrp07)
-Portfolio: [rudraprasadrout.github.io](https://rudraprasadrout.github.io/)
+<p align="center">
+  <a href="mailto:routrp07@gmail.com"><img src="https://img.shields.io/badge/Email-routrp07@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://linkedin.com/in/routrp07"><img src="https://img.shields.io/badge/LinkedIn-routrp07-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://rudraprasadrout.github.io/"><img src="https://img.shields.io/badge/Portfolio-rudraprasadrout.github.io-6A5ACD?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio" /></a>
+</p>
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake.svg" width="100%" />
