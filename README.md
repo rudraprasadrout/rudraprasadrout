@@ -2,10 +2,17 @@
   <img src="https://capsule-render.vercel.app/api?type=soft&color=6A5ACD&height=200&section=header&text=Rudra%20Prasad%20Rout&fontSize=60&animation=fadeIn&fontAlignY=40&fontColor=FFFFFF" width="100%" />
 </p>
 
-<div align="center">
-  <h3>Data Science & ML student at DRIEMS University</h3>
-  <p>I build machine learning projects and put them online.</p>
-</div>
+<table align="center">
+  <tr>
+    <td width="200" align="center">
+      <img src="assets/pixel-me.gif" width="180" alt="Pixel art portrait of Rudra" />
+    </td>
+    <td valign="middle">
+      <h3>Data Science & ML student at DRIEMS University</h3>
+      <p>I build machine learning projects and put them online.</p>
+    </td>
+  </tr>
+</table>
 
 <p align="center">
   <a href="https://rudraprasadrout.github.io/"><img src="https://img.shields.io/badge/Portfolio-6A5ACD?style=for-the-badge" /></a>
@@ -133,6 +140,48 @@ Right now I'm working on model deployment and backend APIs for ML, and learning 
 | **Olympics Explorer** | 120 years of Olympic data in a Streamlit dashboard | [Live](https://olympics-analysis-web-app-0v23.onrender.com/) / [Code](https://github.com/rudraprasadrout/Olympics_analysis_web_app) |
 
 </details>
+
+---
+
+### How the bigger projects work
+
+**PathNER** takes weather data, past disruptions and field reports, scores every road for risk, and turns that into isolation counts, forecasts and safer routes.
+
+```mermaid
+flowchart LR
+    A["Weather data, past disruptions, field reports"] --> B["Road graph: 968 settlements, 840 roads"]
+    B --> C["Risk model: score 0-100 per road"]
+    C --> D["Isolation index"]
+    C --> E["24/48/72h forecast"]
+    C --> F["Safe route finder"]
+    D --> G["Flask REST API"]
+    E --> G
+    F --> G
+    G --> H["Dashboard and offline field reporter"]
+```
+
+**SwachhLens** processes each photo before anything is stored, then merges duplicates and ranks the ticket by urgency.
+
+```mermaid
+flowchart LR
+    A["Citizen photo"] --> B["Mistral Pixtral classifies the waste"]
+    A --> C["OpenCV blurs faces and number plates"]
+    B --> D["Merge reports within 20m"]
+    C --> D
+    D --> E["Urgency score 1-10"]
+    E --> F["Officer dashboard"]
+```
+
+**My usual workflow** for the smaller ML projects:
+
+```mermaid
+flowchart LR
+    A["Clean data and EDA"] --> B["scikit-learn pipeline"]
+    B --> C["Compare models and pick one"]
+    C --> D["Save with joblib"]
+    D --> E["Flask API or Streamlit app"]
+    E --> F["Deploy on Render or Netlify"]
+```
 
 ---
 
