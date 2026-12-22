@@ -12,6 +12,12 @@
 
 ### About
 
+<p align="center">
+  <img src="assets/ascii-animation.gif"
+       width="65%"
+       alt="Rudra in ASCII art, coding at his laptop" />
+</p>
+
 I'm a B.Tech CSE (Data Science) student at DRIEMS University, Cuttack. Most of what I do is train a model, wrap it in a Flask or Streamlit app, and deploy it so anyone can try it.
 
 Right now I'm working on model deployment and backend APIs for ML, and learning MLOps (MLflow, DVC, CI/CD) and AWS. I'm looking for Data Science, ML and Python backend internships.
