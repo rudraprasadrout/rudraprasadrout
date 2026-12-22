@@ -43,9 +43,8 @@ Right now I'm working on model deployment and backend APIs for ML, and learning 
 <table align="center">
   <tr>
     <td align="center" width="25%"><h2>Top 8</h2><sub>of 3,700+ teams<br>ESSPL TechNova 3.0</sub></td>
-    <td align="center" width="25%"><h2>Top 50</h2><sub>university teams<br>Smart India Hackathon 2025</sub></td>
     <td align="center" width="25%"><h2>2x SIH</h2><sub>Team Leader<br>2025 and 2026</sub></td>
-    <td align="center" width="25%"><h2>4</h2><sub>live ML web apps<br>deployed on Render and Netlify</sub></td>
+    <td align="center" width="25%"><h2>Multiple</h2><sub>live ML web apps<br>deployed on Render and Netlify</sub></td>
   </tr>
 </table>
 
