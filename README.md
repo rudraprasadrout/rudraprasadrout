@@ -1,18 +1,18 @@
-<table width="100%" border="0">
-  <tr>
-    <td width="42%" align="center" valign="middle">
-      <img src="assets/ascii-animation.gif"
-           width="100%"
-           alt="Rudra ASCII animation" />
-    </td>
-    <td width="58%" align="left" valign="middle">
-      <h1>Rudra Prasad Rout</h1>
-      <h3>Data Science Student | ML Engineer</h3>
-      <p>
-        Building machine learning models, backend APIs
-        and practical applications.
-      </p>
-      <p>
+<div align="center">
+  <table border="0">
+    <tr>
+      <td align="center" valign="middle" width="40%">
+        <img src="assets/ascii-animation.gif"
+             width="280"
+             alt="Rudra ASCII animation" />
+      </td>
+      <td align="left" valign="middle">
+        <h1>Rudra Prasad Rout</h1>
+        <h3>Data Science Student | ML Engineer</h3>
+        <p>
+          Building machine learning models, backend APIs
+          and practical applications.
+        </p>
         <a href="https://rudraprasadrout.github.io/">
           <img src="https://img.shields.io/badge/Portfolio-6A5ACD?style=for-the-badge" />
         </a>
@@ -22,12 +22,14 @@
         <a href="mailto:routrp07@gmail.com">
           <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
         </a>
-      </p>
-    </td>
-  </tr>
-</table>
+      </td>
+    </tr>
+  </table>
+</div>
 
 ---
+
+```
 
 ### About
 
