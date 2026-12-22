@@ -1,5 +1,7 @@
 <p align="center">
-  <img src="assets/banner.gif" width="100%" alt="Rudra Prasad Rout, Data Science student and ML engineer" />
+  <img src="assets/ascii-animation.gif"
+       width="65%"
+       alt="Rudra in ASCII art, coding at his laptop" />
 </p>
 
 <p align="center">
@@ -11,12 +13,6 @@
 ---
 
 ### About
-
-<p align="center">
-  <img src="assets/ascii-animation.gif"
-       width="65%"
-       alt="Rudra in ASCII art, coding at his laptop" />
-</p>
 
 I'm a B.Tech CSE (Data Science) student at DRIEMS University, Cuttack. Most of what I do is train a model, wrap it in a Flask or Streamlit app, and deploy it so anyone can try it.
 
