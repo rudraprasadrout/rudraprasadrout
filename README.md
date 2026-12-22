@@ -1,7 +1,7 @@
 <p align="center">
   <img src="assets/ascii-animation.gif"
-       width="65%"
-       alt="Rudra in ASCII art, coding at his laptop" />
+       width="600"
+       alt="Rudra's ASCII terminal animation" />
 </p>
 
 <p align="center">
